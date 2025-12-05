@@ -14,7 +14,7 @@ This guide shows how to use sprints and projects day-to-day, with quick flows an
 - Start a solo sprint: `/sprint start minutes:25`
 - Host a team sprint: `/sprint host minutes:25` (share the code)
 - Join a team: `/sprint join` (or pass a `code`)
-- Track words: `/sprint wc add delta:250` (repeat as you write)
+- Track words: `/sprint wc add new-words:250` (repeat as you write)
 - See totals: `/sprint wc summary`
 - End your sprint: `/sprint end`
 
