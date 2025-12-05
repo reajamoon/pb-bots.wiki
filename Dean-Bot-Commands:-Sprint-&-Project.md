@@ -1,5 +1,3 @@
-# Dean Bot Commands: Sprint & Project
-
 This guide shows how to use sprints and projects day-to-day, with quick flows and tips to keep things smooth.
 
 ## Sprint
